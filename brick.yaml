@@ -1,0 +1,12 @@
+name: simple_freezed_model
+description: Mason brick for freezed models.
+
+version: 1.0.0+1
+environment:
+  mason: ^0.1.1
+vars:
+  name:
+    type: string
+    description: Freezed model name
+    default: model
+    prompt: Enter the name of the model

@@ -1,0 +1,3 @@
+# simple_freezed_model
+
+mason make simple_freezed_model my_model_name
